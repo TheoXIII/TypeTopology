@@ -16,3 +16,13 @@ that are in particular Big O classes.
 import gist.Complexity.BigO
 
 \end{code}
+
+Remaining descriptions TODO
+
+\begin{code}
+
+import gist.Complexity.HeadExample
+import gist.Complexity.Language
+import gist.Complexity.NumericPrograms
+
+\end{code}
